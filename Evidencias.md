@@ -1,0 +1,5 @@
+Durante el proceso del proyecto, tuvimos bastantes desaciertos que nos perjudicaron en cuanto al avance del mismo, ejemplo: durante la implementacion tuvimos problemas con la creacion de la PCB nos afecto la falta de experiencia, ya que varias veces fue rechazado el diseño, adicionalmente, en el ensamblaje no tuvimos en cuanta el uso y condiciones de los sensores, y por falta de comunicacion quemamos varios componentes.
+<img width="1500" height="1263" alt="ee0ba3d8-c16e-4928-b701-b1d5c3263e70" src="https://github.com/user-attachments/assets/0b66802a-ba3d-4331-b171-66714c1ae526" />
+<img width="1200" height="1600" alt="d3ac0120-7f4f-4ad3-98c8-076b0a5e78a8" src="https://github.com/user-attachments/assets/27e30d77-ba36-44dd-9776-b7c65aed1784" />
+<img width="1200" height="1600" alt="04e60c53-5baf-4969-905c-8218293ae11a" src="https://github.com/user-attachments/assets/e36b433c-e4fa-4945-a32a-039171c8549b" />
+<img width="1200" height="1600" alt="7dc0067a-4629-4823-a685-ffa21899be5c" src="https://github.com/user-attachments/assets/fff1186e-a57f-4ab9-a9c3-8363e6e81166" />
