@@ -3,3 +3,4 @@ Integrantes: Juan Esteban Niño Contreras Juan Sebastián Urbina Descripcion: El
 Palabras clave: Potabilización del agua, tratamiento de agua rural, filtración modular, automatización electrónica, monitoreo de calidad del agua.
 Poster:
 <img width="2245" height="1587" alt="image" src="https://github.com/user-attachments/assets/b987fb3c-1b60-4bfa-b117-5837b1fa15ef" />
+https://youtu.be/uhEB-OO43jk?si=G2ZPMnuURtNf1gmT
