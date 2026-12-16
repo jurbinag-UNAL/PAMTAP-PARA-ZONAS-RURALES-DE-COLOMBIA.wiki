@@ -10,3 +10,17 @@
 
 
 <img width="1337" height="754" alt="proyectoPlaca B 3dddd" src="https://github.com/user-attachments/assets/fbacf72a-37cc-4e7d-a7cd-f6d803b29775" />
+Naciones Unidas, “Objetivos de Desarrollo Sostenible”. [En línea]. Disponible en:
+https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/. [Accedido:
+4-nov-2026].
+[2] Departamento Administrativo Nacional de Estadística (DANE), “Resultados para población
+campesina: Encuesta Nacional de Calidad de Vida (ECV) 2024,” Bogotá, Colombia, jun. 19,
+2025. [En línea]. Disponible en:
+https://www.dane.gov.co/files/operaciones/ECV/bol-campesinos-ECV-2024.pdf. [Accedido:
+4-nov-2026].
+[3] Ministerio de Salud y Protección Social, Ministerio de Vivienda, Ciudad y Territorio,
+Instituto Nacional de Salud y Superintendencia de Servicios Públicos Domiciliarios, “Informe
+Nacional de Calidad del Agua para Consumo Humano (INCA 2023),” Bogotá, Colombia, 2025.
+[En línea]. Disponible en:
+https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/SA/inca-2023.pdf.
+[Accedido: 4-nov-2026].
