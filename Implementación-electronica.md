@@ -16,6 +16,8 @@ https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/. [Ac
 [2] Departamento Administrativo Nacional de Estadística (DANE), “Resultados para población
 campesina: Encuesta Nacional de Calidad de Vida (ECV) 2024,” Bogotá, Colombia, jun. 19,
 2025. [En línea]. Disponible en:
+<img width="1526" height="1044" alt="image" src="https://github.com/user-attachments/assets/1b26fec8-faab-42e7-85f3-1e1aa8a6e364" />
+
 https://www.dane.gov.co/files/operaciones/ECV/bol-campesinos-ECV-2024.pdf. [Accedido:
 4-nov-2026].
 [3] Ministerio de Salud y Protección Social, Ministerio de Vivienda, Ciudad y Territorio,
